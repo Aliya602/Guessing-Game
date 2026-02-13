@@ -9,6 +9,8 @@ A Python command-line game where players guess a random number between 1-100.
 - 6 attempts to guess correctly
 - Warmer/colder feedback
 - Play again option
+- Range tracking feedback
+- Has colourful output
 
 **How to run:**
 `python guessing_game.py`
